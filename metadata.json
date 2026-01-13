@@ -1,0 +1,5 @@
+{
+  "name": "CryptoBest",
+  "description": "Um minerador universal de criptomoedas com suporte a múltiplos algoritmos PoW, conversões em tempo real para BRL/USD e monitoramento de desempenho.",
+  "requestFramePermissions": []
+}
